@@ -132,14 +132,6 @@ Additional guidance may include:
 
 ---
 
-## 🛠️ Roadmap / TODO
-
-* Refactor logic using `case` instead of large `if` chains
-* Introduce a reusable template for single-check development
-* Improve summary output formatting and usability
-
----
-
 ## ⚠️ Disclaimer
 
 PawPrint has been thoroughly tested across a wide range of environments and is designed to be safe and non-intrusive. However as with any publicly avalible script we reccomend you read it. Running it is at your own risk.
