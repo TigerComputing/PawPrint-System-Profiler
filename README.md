@@ -136,4 +136,4 @@ Additional guidance may include:
 
 PawPrint has been thoroughly tested across a wide range of environments and is designed to be safe and non-intrusive. However as with any publicly avalible script we reccomend you read it. Running it is at your own risk.
 
-If you have any concerns before running it, please get in touch with us at **[support@tiger-computing.co.uk](mailto:support@tiger-computing.co.uk)**—we're always happy to help or run it with you.
+If you have any questions or concerns before running it, please get in touch at **[support@tiger-computing.co.uk](mailto:support@tiger-computing.co.uk)**
